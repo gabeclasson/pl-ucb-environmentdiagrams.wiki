@@ -1,0 +1,13 @@
+# Hosting Your Prairielearn (PL) Course On the Internet
+
+## PL is Free and Open-Source
+The biggest barrier discouraging educators from trying new PrairieLearn tools is, of course, setting up PrairieLearn. It may comfort you to know that the process of setting up PrairieLearn for students is easy, and you can do it completely for free because PrairieLearn is 100% open source. PrairieLearn only has paid models for instructors who need to use PL's servers to host, have over 20 students, and have already used PL for free for one term. 
+
+## If you have <= 20 students
+You can run PrairieLearn on PL's own servers completely for free, with all the features PrairieLearn offers. Since you don't have to worry about hosting PL on your institution's servers, you can skip straight to [setting up your course](https://prairielearn.readthedocs.io/en/latest/instructor-guide/). 
+
+## If you have > 20 students
+You can [use PrairieLearn for free indefinitely by hosting it on your institution's servers](https://prairielearn.readthedocs.io/en/latest/running-in-production/setup/). Here is a [video guide on hosting PL](https://www.youtube.com/watch?v=gjVnW6Q-2BE). 
+
+PL allows instructors to host PL completely for free for one term while you decide if you want to use it long term. After that initial term, if you do not have an institutional server or are unable to use one, [PL's servers can be used priced per student](https://www.prairielearn.com/pricing) at various pricing levels dependent on your needs. [For a free trial, contact PL here](https://www.prairielearn.com/contact).
+
