@@ -42,7 +42,7 @@ By default, the granularity is set to 1, which means that no partial credit will
 ### Tolerance
 Tolerance determines the harshness of grading: a high tolerance increases the amount of credit a student receives, while a low tolerance will decrease the amount of credit a student receives. 
 
-Specifically, the student's raw score is define as 
+Specifically, the student's raw score is defined as 
 
 Raw Score = (Tolerance - (Edit distance between student diagram and correct diagram)) / Tolerance
 
