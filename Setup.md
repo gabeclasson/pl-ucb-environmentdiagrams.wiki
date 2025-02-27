@@ -1,3 +1,21 @@
+# Local testing and development
+
+## Docker setup
+
+To locally test and use the tool, clone this repository to your local machine. Also, install [Docker](https://www.docker.com/).
+
+Follow [these instructions](https://firas.moosvi.com/oer/opb_training/content/pl_docker/docker_course_dev.html) to set up the PrairieLearn system locally. However, whenever you see `prairielearn/prairielearn` replace it with `ucbcbt/ucb-prairielearn:latest`.  
+
+Once the Docker image is installed, you can run PrairieLearn by opening docker and then running the following command. 
+```docker run -it --rm -p 3000:3000         -v $PWD:/course         -v /var/run/docker.sock:/var/run/docker.sock         ucbcbt/ucb-prairielearn:latest```
+
+Windows users may find it easier to run the command in [WSL](https://learn.microsoft.com/en-us/windows/wsl/install). If all goes well, you should be able to access the local PrairieLearn portal at [http://localhost:3000/](http://localhost:3000/).
+
+## Using the local PL portal
+Click "load from disk" to load the courses and elements from the repository. Example questions using the Environment Diagram element type are available in the Environment Diagrams: Environment Diagrams".
+
+For more information about how to use PrairieLearn, please see the [instructor documentation](https://prairielearn.readthedocs.io/en/latest/instructor-guide/). 
+
 # Hosting Your Prairielearn (PL) Course On the Internet
 
 ## PL is Free and Open-Source
