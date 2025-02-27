@@ -4,6 +4,11 @@
 
 To locally test and use the tool, clone this repository to your local machine. Also, install [Docker](https://www.docker.com/).
 
+**Note:** Although it has become customary to name the primary Git
+branch `main` rather than `master`, **do not do so for PL repos** as
+the server will not be able to sync them.  The server will only sync
+to the `master` branch.
+
 Follow [these instructions](https://firas.moosvi.com/oer/opb_training/content/pl_docker/docker_course_dev.html) to set up the PrairieLearn system locally. However, whenever you see `prairielearn/prairielearn` replace it with `ucbcbt/ucb-prairielearn:latest`.  
 
 Once the Docker image is installed, you can run PrairieLearn by opening docker and then running the following command. 
