@@ -16,7 +16,7 @@ _Note: If you do end up using your own generator, we recommend taking_ `data['va
 If you choose to use the randomization options we have provided, navigate over to `Qgen_customization.py`. Then, follow the provided steps to set up your question. These instructions are also detailed within the file itself in the comments, if you'd prefer to look there.
 
   1. **Modify the codestring** either by changing the string in `code_string` or by providing a file name in `code_filepath` the codestring should be read from. 
-    1. The program will always override `code_string` with `code_filepath` if the latter is provided, so remember to set it to `None` if you do not want it to be used. 
+     1. The program will always override `code_string` with `code_filepath` if the latter is provided, so remember to set it to `None` if you do not want it to be used. 
     2. Consider making variable names such as "a", "b", etc. if you are randomizing so replacement will be clearer. 
   2. **Set up variable name replacements** in `allowed_names` with 
     1. The original name should be the key
