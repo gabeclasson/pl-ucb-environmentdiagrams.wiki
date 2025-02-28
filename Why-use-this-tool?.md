@@ -6,10 +6,10 @@ Traditionally, program visualization assessments are time consuming or expensive
 * **Grading is faster, less expensive, and more fair** -- Automated graph-based autograding allows grading to provide more fair evaluations of students than could be achieved with the old multi-step rubrics, which can't account for every mistake students can make that was "on the right track"
 
 ## Syncs with Grading Software
-Prarielearn can be made to sync with Gradescope or Canvas automatically so instructors do not have to worry about porting over grades.
+Prairielearn can be made to sync with Gradescope or Canvas automatically so instructors do not have to worry about porting over grades.
 
 ## Easy Extensions
-Extensions on Prarielearn can be synced with Gradescope easily. <!--- What about Canvas? -->
+Extensions on Prairielearn can be synced with Gradescope easily. <!--- What about Canvas? -->
 
 ## Increased Accessibility
 The tool is keyboard-navigable and allows students who cannot write on paper to access the same kind of assessments their classmates can with greater ease.
@@ -18,7 +18,7 @@ The tool is keyboard-navigable and allows students who cannot write on paper to 
 Cheating is harder when every student has a different problem, and we think less likely when students have so much more opportunity to practice! 
 
 ## Open Source and Free-To-Use
-Prarielearn and our tool are both completely free for any individual or institution to use.
+Prairielearn and our tool are both completely free for any individual or institution to use.
 
 # If you don't use program visualizations in your class...
 
