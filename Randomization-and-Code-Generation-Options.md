@@ -13,4 +13,9 @@ If you don't like our randomization options and want to work with your own, you 
 _Note: If you do end up using your own generator, we recommend taking_ `data['variant_seed']` _into your custom function as a variable to use as a randomizer seed for easier debugging. This allows you to see the seed problems were generated with in PrairieLearn, which can be useful if you want to reproduce a student's problem or if you need to reproduce a bug._
 
 ## Using Our Randomization Options
-If you choose to use the randomization options we have provided, navigate over to `Qgen_customization.py`
+If you choose to use the randomization options we have provided, navigate over to `Qgen_customization.py`. Then, follow the provided steps to set up your question.
+
+1. **Modify the codestring** either by changing the string in `code_string` or by providing a file name in `code_filepath` the codestring should be read from. 
+    a. The program will always override `code_string` with `code_filepath` if the latter is provided, so remember to set it to `None` if you do not want it to be used. 
+    b. Consider making variable names such as "a", "b", etc. if you are randomizing so replacement will be clearer. 
+2. Set up variable name replacements in `allowed_names`
