@@ -21,7 +21,7 @@ If you choose to use the randomization options we have provided, navigate over t
   2. **Set up variable name replacements** in `allowed_names` with 
      1. The original name should be the key
      2. The value should be a list of the replacement names as strings and/or functions that can be used to generate replacement names
-  3. ** Set up value assignment replacements** (for expressions coming after "=" where a variable is being assigned) in `allowed_assignment_values` 
+  3. **Set up value assignment replacements** (for expressions coming after "=" where a variable is being assigned) in `allowed_assignment_values` 
      1. The key should be the line number of the expression that needs to be replaced
      2. The value should be the new expression coming after "="
   4. If more in-depth replacements have to happen, such as replacing an `append` statement with an `extend` half of the time, replace the part of the code that needs to be replaced with a string that will never occur in any other part of the code, such as `$$$1$$$` like so `lst.append(x)` --> `lst.$$$1$$$`. Then in `special_replacements`:
