@@ -9,5 +9,5 @@ If you don't like our randomization options and want to work with your own, you 
 
 `data["params"]["codestring"] = yourNewQuestionGenerator(data['variant_seed'])`
 
-_Note: If you do end up using your own generator, we recommend taking in `data['variant_seed']` in as a variable to use as a randomizer seed for easier debugging. This allows you to see the seed problems were generated with in PrairieLearn, which can be useful if you want to reproduce a student's problem or if you need to reproduce a bug. _
+_Note: If you do end up using your own generator, we recommend taking in_ `data['variant_seed']` _in as a variable to use as a randomizer seed for easier debugging. This allows you to see the seed problems were generated with in PrairieLearn, which can be useful if you want to reproduce a student's problem or if you need to reproduce a bug._
 
